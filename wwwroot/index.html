@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To-Do | Ambiente de práctica</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="wrap">
+<header><span class="eyebrow">ASP.NET Core · Entity Framework Core · JavaScript</span><h1>Administrador de tareas</h1>
+<p>Ambiente de práctica — Aplicación To-Do con ASP.NET Core, EF Core y JavaScript.</p></header>
+<section class="panel"><h2 id="formHeading">Nueva tarea</h2>
+<form id="todoForm">
+<input type="hidden" id="taskId">
+<label for="title">Nombre de la tarea</label><input id="title" required maxlength="200" placeholder="Ej. Estudiar Entity Framework">
+<label class="check"><input id="isComplete" type="checkbox"> Completada</label>
+<div class="actions"><button type="submit" id="saveBtn">Guardar tarea</button><button type="button" class="secondary" id="cancelBtn" hidden>Cancelar edición</button></div></form></section>
+<section class="panel"><div class="section-header"><h2>Mis tareas</h2><button class="secondary" id="refreshBtn">Actualizar lista</button></div><p id="message" role="status" aria-live="polite"></p><div id="taskList"></div></section>
+<footer>Ambiente de práctica · Crear, consultar, editar y eliminar tareas</footer>
+</main><script src="app.js" defer></script></body></html>
